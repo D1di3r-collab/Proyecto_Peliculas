@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registros</title>
+    <link rel="stylesheet" href="../estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <section>
+        <div class="divCrud">
+            <h1>Bienvenido a la zona de los Registros</h1>
+        </div>
+    </section>
+</head>
+
+<body>
+
+    <section>
+        <nav class="navbar">
+            <img class="logo" src="../imagenes/logoNav.jpg">
+            <ul class="menu">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../NavBar/peliculas.html">Peliculas</a></li>
+                <li><a href="../NavBar/contactos.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    <section>
+        <div class="imagencrud">
+            <form class="formIngreso" id="foring">
+
+            <h1>Ingresar Pelicula</h1>
+
+            <label>Titulo</label><br>
+            <input type="text" placeholder="Ingrese el titulo" id="titulo" minlength="2" maxlength="50" required><br>
+
+         <label>Año</label><br>
+            <input type="number" placeholder="Ingrese el año" id="anio" min="1900" max="2030" required><br>
+                    
+            <label>Categoria</label><br>
+
+            <select id="categoria">
+                <option>Accion</option>
+                <option>Comedia</option>
+                <option>Terror</option>
+                <option>Drama</option>
+            </select><br>
+
+            <label>Director</label><br>
+            <input type="text" placeholder="Ingrese el director" id="director" minlength="3" maxlength="50" required><br>
+
+            <label>Imagen de la pelicula</label><br>
+            <input type="file" accept="image/*" id="imagenP"><br>
+
+            <button type="submit">
+                Guardar
+            </button>
+
+        
+            <img src="../imagenes/GeminiCineEseit.png">
+        </div>
+
+    </section>
+
+    <section>
+        <h2>Estos son los agregados:</h2><br>
+        <div id="contenedorPeliculas">
+            
+
+        </div>
+    </section>
+    <section>
+        <div class="palomitas"  id="contenedorPelis">
+            <img src="../imagenes/palomitas.png" id="decoracion">
+            <img src="../imagenes/palomitas.png" id="decoracion2">
+            <img src="../imagenes/logoNav.jpg" id="decoracion3">
+            <img src="../imagenes/logoNav.jpg" id="decoracion4">
+            <img src="../imagenes/decoracion.png" id="decoracion5">
+            <img src="../imagenes/decoracion.png" id="decoracion6">
+            <p>Hecho por Didier Quiñones</p>
+        </div>
+    </section>
+    <script src="../script.js"></script>
+</body>

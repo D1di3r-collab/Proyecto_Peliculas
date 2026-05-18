@@ -1,0 +1,163 @@
+.contenido{
+    width:80%;
+    background:#001938;
+    color:white;
+    padding:20px;
+    margin: auto;
+    display: flex;
+    font-family: 'Almarena', sans-serif;
+    align-items: center;
+    gap: 30px;
+}
+
+.contenido img{
+    width: 30%;
+    border-radius: 15%;
+}
+
+.contenido p{
+    font-size: 25px;
+}
+
+li{
+    font-family: 'Almarena', sans-serif;
+    font-size: 20px;
+    color: aliceblue;
+}
+
+.menu{
+
+    display:flex;
+
+    gap:20px;
+
+    list-style:none;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    background:#001f4d;
+    margin: auto;
+    height: 80px;
+    width: 500px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+}
+
+section{
+    width:80%;
+    background:#001938;
+    color:white;
+    padding:20px;
+    margin: auto;
+    display: flex;
+    font-family: 'Almarena', sans-serif;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.logo{
+    width: 20%;
+}
+
+/*area de los archivos del nav bar */
+
+h1{
+    font-family: 'Almarena', sans-serif;
+}
+
+.divPelis{
+    width:80%;
+    background:#001938;
+    color:white;
+    padding:20px;
+    margin: auto;
+    display: flex;
+    font-family: 'Almarena', sans-serif;
+    align-items: center;
+    gap: 30px;
+}
+
+
+/*css form de ingreso */
+
+.formIngreso{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.imagencrud{
+    width:80%;
+    background:#001938;
+    color:white;
+    padding:20px;
+    margin: auto;
+    display: flex;
+    font-family: 'Almarena', sans-serif;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.imagencrud img{
+    width: 30%;
+    border-radius: 15%;
+    margin: auto;
+}
+
+.palomitas img{
+    width:70px
+
+}
+
+#decoracion{
+    position: fixed; 
+    top: 10px;
+    right: 20px;
+}
+
+#decoracion2{
+    position: fixed; 
+    bottom: 10px;
+    left: 20px;
+}
+
+#decoracion3{
+    position: fixed; 
+    top: 10px;
+    left: 20px;
+}
+
+#decoracion4{
+    position: fixed; 
+    bottom: 10px;
+    right: 20px;
+}
+
+#decoracion5{
+    position: fixed; 
+    top: 230px;
+    left: 20px;
+}
+
+#decoracion6{
+    position: fixed; 
+    top: 230px;
+    right: 20px;
+}
+
+#contenedorPelis{
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 20px;
+    padding: 20px;
+}
+

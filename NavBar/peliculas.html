@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Peliculas</title>
+    <link rel="stylesheet" href="../estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap" rel="stylesheet">
+
+    <section>
+        <div class="divPelis">
+            <h1>Estas Son las peliculas en el catalogo</h1>
+        </div>
+    </section>
+</head>
+<body>
+
+    <section>
+
+        <nav class="navbar">
+            <img class="logo" src="../imagenes/logoNav.jpg">
+            <ul class="menu">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="../NavBar/contactos.html">Contacto</a></li>
+                <li><a href="../NavBar/crud.html">CRUD</a></li>
+            </ul>
+        </nav>
+    </section>
+
+    
+
+    <section>
+        <select id="filtroCategoria">
+            <option value="todas">Todas</option>
+            <option value="Accion">Acción</option>
+            <option value="Drama">Drama</option>
+            <option value="Terror">Terror</option>
+            <option value="Comedia">Comedia</option>
+        </select>
+        <div class="palomitas"  id="contenedorPelis">
+            <img src="../imagenes/palomitas.png" id="decoracion">
+            <img src="../imagenes/palomitas.png" id="decoracion2">
+            <img src="../imagenes/logoNav.jpg" id="decoracion3">
+            <img src="../imagenes/logoNav.jpg" id="decoracion4">
+            <img src="../imagenes/decoracion.png" id="decoracion5">
+            <img src="../imagenes/decoracion.png" id="decoracion6">
+        </div>
+    </section>
+
+    <script src="scriptp.js"></script>
+</body>
